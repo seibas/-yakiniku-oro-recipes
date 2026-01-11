@@ -1,0 +1,8 @@
+<!-- Bottom right: Sauce bowl silhouette -->
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" fill="none">
+  <g opacity="0.5">
+    <ellipse cx="40" cy="68" rx="24" ry="8" fill="#C99A83"/>
+    <ellipse cx="40" cy="72" rx="16" ry="4" fill="#8B2635"/>
+    <ellipse cx="40" cy="76" rx="8" ry="2" fill="#D4A373"/>
+  </g>
+</svg>

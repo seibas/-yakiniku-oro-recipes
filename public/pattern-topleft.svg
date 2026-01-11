@@ -1,0 +1,10 @@
+<!-- Simple SVG patterns for decorative corners. Replace with more detailed art as needed. -->
+
+<!-- Top left: Seigaiha (wave) pattern -->
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" fill="none">
+  <g opacity="0.5">
+    <path d="M0 80 Q40 40 80 80" stroke="#A8B5A0" stroke-width="2" fill="none"/>
+    <path d="M0 60 Q40 20 80 60" stroke="#A8B5A0" stroke-width="2" fill="none"/>
+    <path d="M0 40 Q40 0 80 40" stroke="#A8B5A0" stroke-width="2" fill="none"/>
+  </g>
+</svg>

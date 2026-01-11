@@ -1,0 +1,8 @@
+<!-- Bottom left: Bamboo silhouette -->
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" fill="none">
+  <g opacity="0.5">
+    <rect x="36" y="40" width="8" height="32" rx="4" fill="#A8B5A0"/>
+    <rect x="44" y="56" width="4" height="16" rx="2" fill="#A8B5A0"/>
+    <ellipse cx="40" cy="48" rx="12" ry="4" fill="#A8B5A0"/>
+  </g>
+</svg>
